@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Slideshow Pink</title>
+
+  <!-- Responsive HP -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="slideshow">
+  <img id="slide" src="img1.jpg">
+
+  <div class="overlay">
+    <h1 id="caption">Untuk Wanita terindah</h1>
+  </div>
+
+  <button onclick="playMusic()" class="play-btn">▶ Play</button>
+</div>
+
+<audio id="Music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+
+  /* Background pink aesthetic */
+  background: linear-gradient(135deg, #ff4da6, #ff99cc, #ffcce6);
+}
+
+.slideshow {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+  animation: fade 1s ease-in-out;
+}
+
+/* Overlay pink */
+.slideshow::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(255, 105, 180, 0.2);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 60px;
+  left: 20px;
+  color: white;
+  z-index: 2;
+}
+
+.overlay h1 {
+  font-size: 28px;
+  text-shadow: 2px 2px 15px rgba(0,0,0,0.8);
+
+  /* TikTok style */
+  background: rgba(255, 20, 147, 0.6);
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* Tombol musik */
+.play-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 3;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4da6;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@keyframes fade {
+  from { opacity: 0.4; transform: scale(1.05); }
+  to { opacity: 0.9; transform: scale(1); }
+}
